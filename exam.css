@@ -1,0 +1,41 @@
+.main-container{
+    height: 440px;
+    width: 800px;
+    border:2px solid;
+
+}
+.mainn{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.first-image-container,.second-image-container{
+    height:200px;
+    width: 770px;
+    border: 2px solid;
+    margin: 10px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+img{
+    border-radius: 100%;
+    display:inline-block;
+    height: 150px;
+    width:160px;
+    margin:15px;
+   
+    
+    
+}
+.item-container{
+     position: relative;
+}
+p{
+    position: absolute;
+    top:70px;
+    right:70px;
+    color: blue;
+    font-size:medium;
+    
+}
